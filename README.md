@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=220&section=header&text=Hailemeskel%20Girum&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Fullstack%20Web%20Developer&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D1117,100:58A6FF&height=220&section=header&text=Hailemeskel%20Girum&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Fullstack%20Web%20Developer&descAlignY=60&descSize=18" width="100%" />
 
 <a href="https://github.com/haile444">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=650&lines=React+%7C+Angular+%7C+Node.js+%7C+.NET;Building+Scalable+Web+Applications;From+idea+to+deployment+%F0%9F%9A%80" alt="Typing SVG" />
